@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "83rAZiqiI34ZscVW5qJYOokq7T/NEN6CX7eYlZDU/rE=",
+  "Source": "MiniStockTracker",
+  "BasePath": "_content/MiniStockTracker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
